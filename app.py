@@ -19,7 +19,7 @@ st.set_page_config("Multiple Linear Regression",layout = "centered")
 def load_css(file):
     with open(file) as f:
         st.markdown(f"<style>{f.read()}<style>",unsafe_allow_html=True) #allowing html style tag to work
-load_css("style1.css")
+load_css("style.css")
 
 #Title
 
